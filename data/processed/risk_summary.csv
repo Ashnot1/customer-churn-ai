@@ -1,0 +1,5 @@
+RiskCategory,Customers,ActualChurners,AverageRisk,MonthlyCharges,RiskWeightedExposure
+Low,3670,272,0.07,205633.45,14874.55
+Moderate,710,169,0.25,45662.9,11396.77
+High,1620,685,0.45,118922.6,53660.87
+Critical,1043,743,0.7,85897.65,60126.4

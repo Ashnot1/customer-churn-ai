@@ -1,0 +1,44 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Credentials and environment variables
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary files
+*.tmp
+*.log
+
+# Customer-level datasets pending publication review
+data/raw/
+data/processed/customer_churn.db
+data/processed/customer_churn_scored.csv
+data/processed/telco_churn_cleaned.csv
+
+# Tableau workbook pending publication review
+*.twbx
+
+# Generated machine learning models
+*.joblib
+
+# Additional local exclusions
+.venv/
+.~*
