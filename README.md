@@ -298,43 +298,53 @@ Under the specified assumptions, financially weighted AI targeting produced the 
 
 Because the simulation uses model-generated churn scores to estimate financial outcomes, these results do not independently establish real-world superiority or causal intervention effectiveness.
 
-## 12. Tableau Business Intelligence Dashboards
+## Tableau Business Intelligence Dashboards
 
-Three interconnected dashboards were developed to support different business decision-making needs.
+Three interconnected Tableau dashboards were developed to translate customer analytics, predictive modeling, and financial simulations into actionable business insights.
 
-### Dashboard 1: Executive Customer Churn Overview
+### Dashboard 1 — Executive Customer Churn Overview
 
-Descriptive and diagnostic analytics focused on:
+Provides executive-level visibility into customer churn, historical revenue exposure, and high-risk customer segments.
 
-- Customer population
-- Historical churn rate
-- Revenue exposure
-- Customer risk distribution summary
-- Churn by contract, internet service, and tenure
+![Executive Customer Churn Overview](dashboards/images/executive_churn_overview.png)
 
-### Dashboard 2: AI Customer Retention Intelligence
+**Key insights:**
+- 7,043 customer records analyzed.
+- 26.54% observed customer churn rate.
+- $139,131 in monthly charges associated with historical churn.
+- Month-to-month customers exhibited a 42.71% churn rate.
+- Customers within their first six months exhibited a 52.94% churn rate.
 
-Predictive analytics focused on:
+### Dashboard 2 — AI Customer Retention Intelligence
 
-- Model performance indicators
-- Customer risk distribution
-- Feature importance
-- Classification threshold comparison
-- Customer retention prioritization
+Translates logistic regression model predictions into customer risk classifications and financially informed retention prioritization.
 
-### Dashboard 3: Retention Strategy & Financial Impact
+![AI Customer Retention Intelligence](dashboards/images/ai_retention_intelligence.png)
 
-Prescriptive analytics focused on:
+**Key insights:**
+- ROC-AUC of 0.8421 on 1,409 held-out customer records.
+- Churn recall of 75.40% at the selected classification threshold.
+- Precision of 51.93% at a 30% classification threshold.
+- Customer tenure was the strongest predictive feature.
+- Financial prioritization combines predicted churn probability with monthly subscription revenue.
 
-- Estimated campaign ROI
-- Modeled net financial benefit
-- Expected customer saves
-- Break-even intervention success rate
-- Financial scenario comparison
-- Targeting strategy comparison
-- ROI sensitivity analysis
+### Dashboard 3 — Retention Strategy & Financial Impact
 
-Dashboard screenshots and public links will be added following publication review.
+Evaluates the modeled financial viability of targeted retention campaigns through scenario analysis, sensitivity analysis, and strategy comparisons.
+
+![Retention Strategy and Financial Impact](dashboards/images/retention_financial_impact.png)
+
+**Key insights:**
+- 55.90% estimated base-case campaign ROI.
+- $6,987 in modeled net financial benefit.
+- Approximately 61 expected customer saves.
+- 12.83% break-even intervention success rate.
+- $5,789 in incremental modeled net benefit compared with random targeting.
+- Five customer targeting strategies evaluated.
+
+**Disclaimer:** Financial projections represent hypothetical simulations based on historical customer data and assumed intervention effectiveness. They do not represent realized business outcomes.
+
+Static dashboard previews are provided for portfolio demonstration. Individual customer records are excluded from these previews.
 
 ## 13. Responsible AI and Model Limitations
 
