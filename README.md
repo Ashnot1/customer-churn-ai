@@ -2,7 +2,7 @@
 
 ## Interactive Tableau Dashboards
 
-[View the Interactive Tableau Dashboards][View the Interactive Tableau Dashboards] (https://public.tableau.com/views/AI-PoweredCustomerChurnRetentionIntelligence/ExecutiveChurnOverview?:showVizHome=no)
+[View the Interactive Tableau Dashboards](https://public.tableau.com/views/AI-PoweredCustomerChurnRetentionIntelligence/ExecutiveChurnOverview?:showVizHome=no)
 
 The Tableau workbook contains three interactive dashboards:
 
