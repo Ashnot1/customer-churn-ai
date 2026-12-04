@@ -42,3 +42,6 @@ data/processed/telco_churn_cleaned.csv
 # Additional local exclusions
 .venv/
 .~*
+
+# Tableau Hyper diagnostic logs
+hyperd.log
