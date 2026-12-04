@@ -289,6 +289,8 @@ Five customer targeting approaches were evaluated under consistent base-case fin
 
 The random selection benchmark was evaluated across 1,000 simulations.
 
+All five targeting strategies are evaluated within the same eligible customer population, which was previously screened using model-generated churn risk scores. Consequently, the incremental financial benefit demonstrates the modeled value of financially informed prioritization within an AI-screened population, rather than an independently validated comparison between AI and non-AI retention programs.
+
 ### Incremental Modeled Value of AI
 
 - ROI improvement over random targeting: 46.31 percentage points.
@@ -392,27 +394,34 @@ Track actual campaign costs, retention outcomes, contribution benefit, customer 
 
 ## 15. Repository Structure
 
-    customer-churn-ai/
-    ├── dashboards/
-    ├── data/
-    │   ├── raw/
-    │   └── processed/
-    ├── models/
-    ├── notebooks/
-    │   ├── 01_data_exploration.ipynb
-    │   ├── 02_sql_business_analysis.ipynb
-    │   ├── 03_exploratory_data_analysis.ipynb
-    │   ├── 04_predictive_modeling.ipynb
-    │   └── 05_retention_strategy_roi.ipynb
-    ├── reports/
-    ├── sql/
-    │   ├── 01_customer_overview.sql
-    │   ├── 02_churn_segmentation.sql
-    │   ├── 03_revenue_exposure.sql
-    │   └── 04_customer_retention_analysis.sql
-    ├── .gitignore
-    ├── requirements.txt
-    └── README.md
+   customer-churn-ai/
+├── dashboards/
+│   └── images/
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── public/
+├── licenses/
+│   └── IBM-DATASET-LICENSE.txt
+├── models/
+├── notebooks/
+│   ├── 01_data_exploration.ipynb
+│   ├── 02_sql_business_analysis.ipynb
+│   ├── 03_exploratory_data_analysis.ipynb
+│   ├── 04_predictive_modeling.ipynb
+│   └── 05_retention_strategy_roi.ipynb
+├── reports/
+│   └── executive_business_report.md
+├── scripts/
+│   └── prepare_public_data.py
+├── sql/
+│   ├── 01_customer_overview.sql
+│   ├── 02_churn_segmentation.sql
+│   ├── 03_revenue_exposure.sql
+│   └── 04_customer_retention_analysis.sql
+├── .gitignore
+├── requirements.txt
+└── README.md
 
 This represents the local development structure. Customer-level data, generated models, virtual environments, databases, and packaged Tableau workbooks are excluded from the planned public repository.
 
@@ -428,9 +437,11 @@ Python 3.9 is no longer supported. A supported Python environment is recommended
 
 From the project root:
 
-    python3 -m venv .venv
+   python3 -m venv .venv
     source .venv/bin/activate
     python -m pip install -r requirements.txt
+
+    mkdir -p data/raw data/processed data/public models
 
 ### Dataset Setup
 
