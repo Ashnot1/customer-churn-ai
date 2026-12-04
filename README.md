@@ -1,5 +1,20 @@
 # AI-Powered Customer Churn & Retention Intelligence
 
+## Interactive Tableau Dashboards
+
+[View the Interactive Tableau Dashboards](https://public.tableau.com/views/AI-PoweredCustomerChurnRetentionIntelligence/ExecutiveChurnOverview)
+
+The Tableau workbook contains three interactive dashboards:
+
+- Executive Customer Churn Overview
+- AI Retention Intelligence
+- Retention Strategy & Financial Impact
+
+The analysis uses IBM's fictional telecommunications
+sample dataset. Published dashboards contain aggregate
+analytical results, and projected financial outcomes
+are based on modeled campaign assumptions.
+
 ### Telenova Communications | End-to-End Business Analytics Project
 
 An end-to-end business analytics solution integrating SQL, Python, machine learning, Tableau, and financial modeling to investigate customer churn, identify at-risk customers, and evaluate targeted retention strategies.
