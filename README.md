@@ -464,6 +464,29 @@ Example:
 
     sqlite3 -header -column data/processed/customer_churn.db < sql/01_customer_overview.sql
 
+
+### Dataset Attribution
+
+- **Dataset:** IBM Telco Customer Churn
+- **Source:** https://github.com/IBM/telco-customer-churn-on-icp4d
+- **Original dataset:** 7,043 customer records and 21 fields
+- **Source repository license:** Apache License 2.0
+- **Verification date:** December 3, 2026
+
+The source dataset used in this project was verified against
+IBM's published dataset using Python and pandas. The comparison
+confirmed identical dimensions, column names, and parsed data values.
+
+This project is an independent business analytics portfolio
+case study. Telenova Communications is a fictional company
+created for demonstration purposes.
+
+The original customer-level dataset and individually scored
+customer records are excluded from public project deliverables.
+Public-facing dashboards use aggregate statistics, model
+performance metrics, and simulated financial outcomes.
+
+
 ## 17. Conclusion
 
 This project demonstrates how descriptive, diagnostic, predictive, and prescriptive analytics can be integrated into a business decision-support solution.
